@@ -1,0 +1,44 @@
+[
+  {
+    "id": "167aa982-2484-4964-9040-8e39e0a9ac1c",
+    "name": "Mark",
+    "role": "Developer",
+    "createdAt": "2026-03-04T19:47:32.249Z",
+    "updatedAt": "2026-03-04T19:47:32.249Z"
+  },
+  {
+    "id": "93ab1a0c-ac1a-4a0f-8222-fb814537c759",
+    "name": "Alice",
+    "role": "Developer",
+    "createdAt": "2026-03-04T19:47:51.175Z",
+    "updatedAt": "2026-03-04T19:47:51.175Z"
+  },
+  {
+    "id": "2cc4358e-1b44-42d7-8551-09898f8497e3",
+    "name": "Bob",
+    "role": "Frontend Developer",
+    "createdAt": "2026-03-04T19:48:01.940Z",
+    "updatedAt": "2026-03-04T19:48:01.940Z"
+  },
+  {
+    "id": "bceb82ae-099e-4c29-b756-4819763f6e47",
+    "name": "Adam",
+    "role": "Backend Developer",
+    "createdAt": "2026-03-04T19:48:09.339Z",
+    "updatedAt": "2026-03-04T19:48:09.339Z"
+  },
+  {
+    "id": "2e05147b-65b6-4351-89d2-099f3ca80f5e",
+    "name": "Eve",
+    "role": "Human Resources",
+    "createdAt": "2026-03-04T19:48:22.453Z",
+    "updatedAt": "2026-03-04T19:48:22.453Z"
+  },
+  {
+    "id": "085cef09-295d-4c63-88bc-0170672350a5",
+    "name": "Evan",
+    "role": "Chief Executive Officer",
+    "createdAt": "2026-03-04T19:48:40.060Z",
+    "updatedAt": "2026-03-04T19:48:40.060Z"
+  }
+]
