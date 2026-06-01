@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
 import { ColumnService } from '../services/columnService';
 
-const router = Router();
+const router: Router = Router();
 
 // GET all columns
 router.get('/', async (req: Request, res: Response) => {

@@ -40,5 +40,12 @@
     "role": "Chief Executive Officer",
     "createdAt": "2026-03-04T19:48:40.060Z",
     "updatedAt": "2026-03-04T19:48:40.060Z"
+  },
+  {
+    "id": "d8527a13-7cba-4fca-a7c1-d310b7282150",
+    "name": "Markus",
+    "role": "Developer",
+    "createdAt": "2026-06-01T14:20:49.437Z",
+    "updatedAt": "2026-06-01T14:20:49.437Z"
   }
 ]

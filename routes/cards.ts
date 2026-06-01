@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
 import { CardService } from '../services/cardService';
 
-const router = Router();
+const router: Router = Router();
 
 // GET all cards
 router.get('/', async (req: Request, res: Response) => {

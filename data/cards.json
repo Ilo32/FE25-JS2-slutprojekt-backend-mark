@@ -25,7 +25,7 @@
     "priority": "low",
     "columnId": "doing",
     "createdAt": "2026-03-07T00:42:20.336Z",
-    "updatedAt": "2026-03-13T19:06:28.264Z",
+    "updatedAt": "2026-06-01T14:25:33.966Z",
     "assignee": "93ab1a0c-ac1a-4a0f-8222-fb814537c759"
   },
   {
@@ -89,7 +89,7 @@
     "columnId": "doing",
     "category": "Frontend Developer",
     "createdAt": "2026-03-11T14:38:48.648Z",
-    "updatedAt": "2026-03-15T13:08:57.988Z",
+    "updatedAt": "2026-06-01T14:25:36.381Z",
     "assignee": "2cc4358e-1b44-42d7-8551-09898f8497e3"
   },
   {
@@ -127,9 +127,20 @@
     "title": "Add better readability.",
     "description": "This is a critical task but all code needs better readability as I did this quite hastily.",
     "priority": "high",
-    "columnId": "new",
+    "columnId": "doing",
     "category": "Developer",
     "createdAt": "2026-03-11T14:49:17.914Z",
-    "updatedAt": "2026-03-11T14:49:17.914Z"
+    "updatedAt": "2026-06-01T14:25:39.745Z",
+    "assignee": "167aa982-2484-4964-9040-8e39e0a9ac1c"
+  },
+  {
+    "id": "0578c922-8949-4e83-829a-26686eac05d8",
+    "title": "A new card experiment",
+    "description": "Descriptions are quite important too.",
+    "priority": "medium",
+    "columnId": "new",
+    "category": "Developer",
+    "createdAt": "2026-06-01T14:18:55.675Z",
+    "updatedAt": "2026-06-01T14:18:55.675Z"
   }
 ]

@@ -1,7 +1,7 @@
 import express, { Express } from 'express';
-import cardRoutes from './routes/cards.ts';
-import userRoutes from './routes/users.ts';
-import columnRoutes from './routes/columns.ts';
+import cardRoutes from './routes/cards';
+import userRoutes from './routes/users';
+import columnRoutes from './routes/columns';
 
 const app: Express = express();
 const PORT = process.env.PORT || 3000;
@@ -22,12 +22,10 @@ app.use('/api/cards', cardRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/columns', columnRoutes);
 
-// Health check endpoint
 app.get('/api/health', (req, res) => {
   res.json({ success: true, message: 'API is running' });
 });
 
-// 404 handler
 app.use((req, res) => {
   res.status(404).json({ success: false, error: 'Route not found' });
 });

@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
 import { UserService } from '../services/userService';
 
-const router = Router();
+const router: Router = Router();
 
 // GET all users
 router.get('/', async (req: Request, res: Response) => {
@@ -29,7 +29,7 @@ router.get('/:id', async (req: Request, res: Response) => {
 // POST create new user
 router.post('/', async (req: Request, res: Response) => {
   try {
-    const { name, role } = await req.body;
+    const { name, role } = req.body;
     
     if (!name || !role) {
       return res.status(400).json({ success: false, error: 'Missing required fields' });

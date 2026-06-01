@@ -2,9 +2,10 @@ export interface Card {
   id: string;
   title: string;
   description: string;
-  priority: string;
-  columnId: string;
+  priority: 'low' | 'medium' | 'high';
+  columnId: 'new' | 'doing' | 'done';
   category: string;
+  assignee?: string | null;
   createdAt: string;
   updatedAt: string;
 }
